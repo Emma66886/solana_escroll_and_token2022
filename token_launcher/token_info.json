@@ -1,0 +1,11 @@
+{
+  "name": "Alpha",
+  "symbol": "ALPHA",
+  "mint": "5dxmiDyy1UHs6VkdVYxP5eV4pHgzcD4g2NM2cgqNcG8t",
+  "totalSupply": 1000000,
+  "decimals": 9,
+  "transferFeeBps": 500,
+  "feeCollector": "EBZrq5HzLsxk9dGHRUQUmAfN7UH4tG3X728KMA1yMZx7",
+  "renounced": true,
+  "network": "devnet"
+}

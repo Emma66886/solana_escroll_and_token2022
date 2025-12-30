@@ -1,0 +1,19 @@
+{
+  "name": "token_launcher",
+  "version": "1.0.0",
+  "description": "Deploy Alpha token on Solana with 5% transfer tax",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.14",
+    "@solana/spl-token-metadata": "^0.1.6",
+    "@solana/web3.js": "^1.98.4"
+  }
+}
